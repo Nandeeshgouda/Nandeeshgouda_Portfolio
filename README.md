@@ -1,6 +1,6 @@
-#  Nandeeshgouda Chavanagoudar Portfolio Website
+# Premium Portfolio Website
 
-A polished single-page portfolio  built with plain HTML, CSS, and JavaScript.
+A polished single-page portfolio for Nandeeshgouda Chavanagoudar built with plain HTML, CSS, and JavaScript.
 
 ## Features
 - Cinematic intro animation with a custom letter-based reveal
